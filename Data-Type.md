@@ -99,10 +99,9 @@ lalu apa perbedaan antara slice dan array di golang? silahkan simak tabel beriku
 <!--StartFragment-->
 
 Array | Slice | Map
--- | --
+-- | -- | --
 ukuran / length untuk alokasinya wajib ditentukan pada saat deklarasi | dapat di-set tidak terbatas! | -
 tetapi lengthnya dapat diset otomatis dengan syarat declare+assign secara bersamaan | - | -
-- | - | -
 
 <!--EndFragment-->
 </body>
