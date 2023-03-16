@@ -1,4 +1,5 @@
-# Struct merupakan sebuah tipe data key-value pair, mungkin dapat di sama kan dengan object? tapi sepertinya under the hood behaviour-nya berbeda
+# Struct
+Merupakan sebuah tipe data key-value pair, mungkin dapat di sama kan dengan object? tapi sepertinya under the hood behaviour-nya berbeda
 
 struct pada golang dapat di implementasikan dengan berbagai cara, untuk melihat metode-metode pengimplementasianya silahkan kunjungi [commit ini](https://github.com/Reyuki-san/explore-go/commit/ef5a157cca3356d0773cff7dcd41d11ccec2979a)
 
