@@ -20,7 +20,7 @@ func DoSomething() interface{} {
 contoh kode di atas mungkin akan berguna jika ada method yang di-bind pada struct kosong tersebut sehingga return value nya dapat di casting dan di panggil method yang berkaitan dengan salah satu struct tersebut (?)
 
 ---
-dan perlu diingat juga, bahwa struct yang belum di assign, default valuenya adalah zero-value berdasarkan data tipenya masing2, seperti jika string maka zero-value nya adalah empty string `""` dimana jika di value tersebut di print tidak akan mengeluarkan apa2.
+dan perlu diingat juga, bahwa struct yang belum di assign, default valuenya adalah zero-value berdasarkan data tipenya masing2, seperti jika string maka zero-value nya adalah empty string `""` dimana jika value tersebut di print tidak akan mengeluarkan apa2.
 
 ---
 di golang juga struct dapat di inheritkan, contohnya dapat dilihat pada [commit ini](https://github.com/Reyuki-san/explore-go/commit/ea25da6a92185339b793f93a3e58d647a54f89d6)
@@ -53,6 +53,7 @@ type person struct {
 }
 ```
 umumnya penggunaan tag ini sering digunakan pada saat bermain dengan json dan bisa diakses pula melewati reflect :>
+
 dan ada satu lagi teknik yang sering dipakai ketika bermain dengan json, yaitu penulisan struct secara nested seperti berikut
 ```go
 type student struct {
