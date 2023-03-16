@@ -86,3 +86,6 @@ person := Person{"wick", 21}
 fmt.Println(People(person))
 ```
 jadi fungsi ini sangat berguna untuk fleksibilitas, dan perlu di ingat type alias dapat dilakukan pada semua tipe data, tidak hanya struct saja.
+
+- Referensi
+[Penasaran](http://disq.us/p/2tixh0p)
