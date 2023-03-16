@@ -89,3 +89,24 @@ jadi fungsi ini sangat berguna untuk fleksibilitas, dan perlu di ingat type alia
 
 - Referensi
 [Penasaran](http://disq.us/p/2tixh0p)
+
+# Array
+merupakan sebuah tipe data yang berisi kumpulan/collection dari berbagai native tipe data seperti bool, string, number, dll maupun non-native seperti fungsi, struct, dll
+dalam bahasa pemrograman ada beberapa tipe data lainnya yang termasuk kedalam keluarga array, jika di javascript seperti map, set (?). dan jika di golang itu ada slice, dan di python dictionary, dll (?)
+lalu apa perbedaan antara slice dan array di golang? silahkan simak tabel berikut untuk memahami perbedaannya:
+<html>
+<body>
+<!--StartFragment-->
+
+Array | Slice | Map
+-- | --
+ukuran / length untuk alokasinya wajib ditentukan pada saat deklarasi | dapat di-set tidak terbatas! | -
+tetapi lengthnya dapat diset otomatis dengan syarat declare+assign secara bersamaan | - | -
+- | - | -
+
+<!--EndFragment-->
+</body>
+</html>
+
+---
+saya jadi menyadari bahwa variable yang diberi prefix _ akan di ignore oleh compiler, sehingga menjadi lebih efesien (?)
