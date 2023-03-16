@@ -14,3 +14,24 @@ untuk contoh buffered channel, bisa dilihat pada [commit ini](https://github.com
 kita juga dapat mengontrol sebuah channel menggunakan keyword select, ini mirip seperti konsep switch case, hanya saja diperuntukan khusus untuk channel, dengan keyword tersebut anda dapat mengontrol output dari berbagai channel dan mengarahkannya ketujuan yang ingin dituju
 
 untuk contoh pengimplementasiannya, silahkan kunjungi [commit ini](https://github.com/Reyuki-san/explore-go/commit/705c79bd17e90ff50d88caace8054dfdf75d7e96)
+
+---
+range and close
+anda juga dapat membuat sebuah looping yang bergantung pada channel untuk mengeluarkan data dari channel tersebut. Dan sebagai pengirim, anda dapat menutup channel apabila sudah dipastikan tidak akan ada data lagi yang dikirim ke channnel tersebut.
+untuk contoh pengimplementasiannya anda bisa lihat pada code [commit history ini](https://github.com/Reyuki-san/explore-go/commit/090e3a7c686038d1d00fa6d20444b7f7052da071). Di situ terdapat hal yang unik. Yaitu channel direction, apa itu? singkatnya itu merupakan level akses channel pada golang yang ditentukan dengan keyword `<-` untuk lebih jelasnya simak tabel berikut:
+
+<html>
+<body>
+<!--StartFragment-->
+
+Sintaks | Penjelasan
+-- | --
+ch chan string | Parameter ch bisa digunakan untuk mengirim dan menerima data
+ch chan<- string | Parameter ch hanya bisa digunakan untuk mengirim data
+ch <-chan string | Parameter ch hanya bisa digunakan untuk menerima data
+
+<!--EndFragment-->
+</body>
+</html>
+
+***contoh tabel tersebut dikutip dari website [tutorial golang indonesia](https://dasarpemrogramangolang.novalagung.com/A-channel-range-close.html)**
