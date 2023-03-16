@@ -35,3 +35,8 @@ ch <-chan string | Parameter ch hanya bisa digunakan untuk menerima data
 </html>
 
 ***contoh tabel tersebut dikutip dari website [tutorial golang indonesia](https://dasarpemrogramangolang.novalagung.com/A-channel-range-close.html)**
+
+---
+di dalam select juga, kita dapat memanfaatkan sebuah kondisi timeout, dimana ada sebuah blok kondisi yang akan dieksekusi jika channel tersebut tidak menerima data dalam jumlah waktu yang ditentukan.
+
+untuk melihat contoh implementasinya, silahkan lihat [commit ini](https://github.com/Reyuki-san/explore-go/commit/ac003fac783ac699c817b977bd88431cf03932b4).
