@@ -1,6 +1,6 @@
 # Struct merupakan sebuah tipe data key-value pair, mungkin dapat di sama kan dengan object? tapi sepertinya under the hood behaviour-nya berbeda
 
-struct pada golang dapat di assign dengan berbagai cara, untuk melihat metode2 assign-nya silahkan kunjungi [commit ini](https://github.com/Reyuki-san/explore-go/commit/ef5a157cca3356d0773cff7dcd41d11ccec2979a)
+struct pada golang dapat di implementasikan dengan berbagai cara, untuk melihat metode-metode pengimplementasianya silahkan kunjungi [commit ini](https://github.com/Reyuki-san/explore-go/commit/ef5a157cca3356d0773cff7dcd41d11ccec2979a)
 
 ---
 adapun struct yang tidak mengandung property apapun alias kosong, biasanya digunakan sebagai return value yang void seperti contoh berikut:
