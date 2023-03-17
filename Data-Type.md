@@ -98,14 +98,68 @@ lalu apa perbedaan antara slice dan array di golang? silahkan simak tabel beriku
 <body>
 <!--StartFragment-->
 
-Array | Slice | Map
--- | -- | --
-ukuran / length untuk alokasinya wajib ditentukan pada saat deklarasi | dapat di-set tidak terbatas! | -
-tetapi lengthnya dapat diset otomatis dengan syarat declare+assign secara bersamaan | - | -
+Array | Slice
+-- | --
+kumpulan nilai atau elemen | referensi dari tiap elemen tersebut - untuk membuat sebuah referensi kesebuah array/slice lain kamu dapat menggunakan teknik 2 index seperti `array[startIndex:beforeIndex]` invalid index akan menghasilkan sebuah slice kosong
+ukuran / length untuk alokasinya wajib ditentukan pada saat deklarasi | opsional
+tetapi lengthnya dapat diset otomatis dengan syarat declare+assign secara bersamaan | tidak memerlukan persyaratan tersebut
+\- | merupakan sebuah tipe data reference - perubahan yang ada pada slice akan berdampak pada slice lain yang memiliki alamat memory yang sama
 
 <!--EndFragment-->
 </body>
 </html>
 
 ---
-saya jadi menyadari bahwa variable yang diberi prefix _ akan di ignore oleh compiler, sehingga menjadi lebih efesien (?)
+fungsi utilitas yang biasa digunakan pada slice
+<html>
+<body>
+<!--StartFragment-->
+
+Len | Cap
+-- | --
+return jumlah item yang tersedia saat ini | return max kapasitas yang dapat ditampung - kapasitas dapat berubah jika start indexnya berubah juga, tetapi tidak akan berpengaruh pada beforeIndex
+<!--EndFragment-->
+</body>
+</html>
+
+---
+# Map
+Merupakan keluarga array juga, namun dia itu array asosiatif, sama seperti array asosiatif pada php, sayangnya javascript tidak punya array assoc ya, kasian langsung di convert ke object aowkawo :v. Berbeda dengan syntax type pada typescript, di golang anda dapat menuliskan type dan valuenya (walau valuenya kosong juga bisa) secara inline lhooo, anjay ga tuh :joy:
+```go
+var data map[string]int // map berisi nil tapi di print ga keluar nil nya bjir :v 
+data["one"] = 1 // karna isi mapnya nil tidak bisa assign 😂
+// maka akan muncul error panic!
+
+data = map[string]int{}  // map berisi zero value dari int = 0? ntahlah kawan :v
+data["one"] = 1
+// tidak ada error karena map nil-nya dah di replace oleh operasi assignment di atas 😂
+```
+
+walau sama-sama key-value pair, tetapi map dan struct bukanlah hal yang sama, untuk melihat perbedaan antara Map dan Struct silahkan perhatikan tabel berikut:
+<html>
+<body>
+<!--StartFragment-->
+
+Map | Struct
+-- | --
+sebuah slice asosiatif | like an object
+pointer type | value type
+can iterate with for range loop | doesn't support for range loop (but in js you can do it lol :v)
+kalo value-nya di definisikan sebagai int, ya int semua | boleh campur-campur koq!
+
+<!--EndFragment-->
+</body>
+</html>
+
+untuk contoh pengimplementasian: array, slice dan map bisa kamu kunjungi di commit ini: [array](https://github.com/Reyuki-san/explore-go/commit/e0833fdbfabf5ce66491980e5503c08330e2c0f4) [slice](https://github.com/Reyuki-san/explore-go/commit/13a6cc09253d1f0204f5fe546d3bbcc1182370a5) [map](https://github.com/Reyuki-san/explore-go/commit/bb391b95d9df06529b18b591cc32c8d6818307c5) [map+slice](https://github.com/Reyuki-san/explore-go/commit/8e0cd8539862c0eb9279538a3088aa3eefe85b21)
+
+---
+1. saya juga menyadari bahwa sepertinya setiap tipe data yang non-primitive / non-vanilla itu dapat di kombinasikan ya (?) seperti kombinasi antara struct, map, slice, dll
+2. dan juga saya menyadari hal penting lainnya, bahwa kita perlu mengetahui beberapa hal berikut:
+- pass by value
+- pass by reference
+- pointer type / reference type vs copy type (duplikat data not pointer)
+3. saya jadi menyadari bahwa variable yang diberi prefix _ akan di ignore oleh compiler, sehingga menjadi lebih efesien (?)
+
+referensi:
+- mungkin percakapan di link ini [about the weirdness of nil in golang](https://discord.com/channels/722002048643497994/858888460563513374/1086092050576982016) akan membantu anda dalam memahami contoh kode di atas :v 
