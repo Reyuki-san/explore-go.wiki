@@ -68,6 +68,10 @@ type student struct {
 ```
 
 ---
+untuk mengkonversi data json agar dapat digunakan pada golang, anda dapat menkonversinya menjadi struct ataupun `map[string]interface{}`
+untuk melihat bagaimana cara mengolah sebuah data json, silahkan kunjungi [commit ini](https://github.com/Reyuki-san/explore-go/commit/7a56b3dea2fe1774ac25b54a9a62b282c6d7db39)
+
+---
 kita juga dapat membuat type alias pada sebuah struct
 ```go
 type Person struct {
