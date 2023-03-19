@@ -57,3 +57,8 @@ Jangan ketuker ya antara mutex (mutual exclusion) dan mux itu berbeda :joy: mux 
 nah sebelum bahas mutex kita perlu mengetahui sebuah istilah terlebih dulu. yaitu race condition, apa itu? itu adalah sebuah kondisi dimana dua buah goroutine mengakses/memodifikasi data yang sama secara bersamaan, yang menyebabkan data tersebut menjadi kacau, untuk mendeteksi adanya race condition pada program yang sedang berjalan, anda dapat menggunakan command `go run -race nama_file.go`
 usecase race condition dapat anda lihat pada [commit ini](https://github.com/Reyuki-san/explore-go/commit/ff80c88fbbf1487408ab2ff4438fb21ecf987e6d)
 untuk mengatasi masalah tersebut hadirlah mutex yang memberikan level akses pada data yang bungkus sehingga data tersebut hanya bisa di akses oleh 1 goroutine saja dan jika ada 2 goroutine yang mencoba mengaksesnya maka yang sisanya akan dipaksa menunggu sampai goroutine yang satu itu selesai, di mutex ada istilah lock dan unlock, ketika mengeksekusi instruksi yang berpotensi menimbulkan race condition sudah selesai tereksekusi umumnya akan dilakukan unlock untuk memperbolehkan goroutine lain mengakses scope tersebut.
+
+untuk contoh implementasi dari mutex bisa dilihat di [commit ini](https://github.com/Reyuki-san/explore-go/commit/2d6f0c01489ee7ac66a7ee032926668d2538871d)
+
+note:
+mutex dapat di implemetasikan dengan berbagai cara/variasi tergantung usecase. contoh yang di commit hanya salah satunya saja
