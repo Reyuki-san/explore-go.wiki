@@ -29,7 +29,9 @@ var str string
 // 2. allocated & initialize
 var str string = "hi mom"
 // 3. untyped, tipe data yang belum fix
-var str = "well..."
+const str = "well..."
+// 4. inferred type, detect type from value
+var str = "well to..."
 // 4. short variable declaration, adalah sebuah shorthand to declare a variable, automatically initialize/assign value, and tipe datanya diambil dari tipe data pada value tersebut.
 str := "hi mom"
 ```
