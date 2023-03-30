@@ -7,4 +7,3 @@ Berikut beberapa referensi yang menurut saya menjelaskan beberapa hal secara cle
 - thread safe - merupakan istilah di gomlang yang menyatakan bahwa sesuatu tersebut aman dari race condition (?)
 - green thread - ntahlah belom nyoba explore lebih lanjut, tapi kayaknya berhubungan dengan virtual memory (?)
 - ternyata proses parser, manipulasi string pake regex, dll, itu masuknya ke konsep lexer/scanner coy baru tau gw :joy:
-- a way to initialize and allocate variable in go: [ref](https://stackoverflow.com/questions/9320862/why-would-i-make-or-new)
