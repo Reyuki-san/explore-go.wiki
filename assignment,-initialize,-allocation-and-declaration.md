@@ -3,7 +3,7 @@ Page ini saya buat karena saya merasa perlu untuk menekankan perbedaan antara ha
 
 ## Allocation
 alokasi merupakan teknik memberi alamat memory pada suatu variabel, di golang alokasi dapat dilakukan dengan keyword `make` dan `new`
-jika anda mendapatkan error seperti `panic: runtime error: invalid memory address or nil pointer dereference` kemungkinan besar penyebabnya adalah karena variabel tersebut belum di alokasikan ke sebuah memory.
+jika anda mendapatkan error seperti `panic: runtime error: invalid memory address or nil pointer dereference` kemungkinan besar penyebabnya adalah karena variabel tersebut bersifat pointer dan berisi alamat memori lalu anda mencoba mengambil nilai dari alamat memory tersebut (mendereference) yang sebenarnya belum di alokasikan ke sebuah memory.
 
 ## Initialize
 initialize merupakan sebuah teknik memberi default value pada saat variabel tersebut di alokasikan, dan biasanya dilambangkan dengan operator `=`
@@ -22,8 +22,6 @@ secara umum istilah assignment seringkali merujuk pada memasukkan nilai pada var
 dalam bahasa pemrograman, Declaration statement merupakan sebuah pernyataan untuk melakukan sesuatu, seperti membuat variabel, dll
 pernyataan deklarasi pada sebuah variabel di golang dapat memiliki cara yang bervariasi
 ```go
-// 0. unallocated, karena dia pointer yang dimana defaultnya nil
-var str *string
 // 1. allocated with default value empty string = ""
 var str string
 // 2. allocated & initialize
@@ -35,7 +33,6 @@ var str = "well to..."
 // 4. short variable declaration, adalah sebuah shorthand to declare a variable, automatically initialize/assign value, and tipe datanya diambil dari tipe data pada value tersebut.
 str := "hi mom"
 ```
-
 
 reference:
 - [macam macam cara untuk mengalokasikan variabel](https://stackoverflow.com/questions/9320862/why-would-i-make-or-new)
