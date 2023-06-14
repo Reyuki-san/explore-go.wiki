@@ -8,7 +8,7 @@ Berbicara tentang fungsi/method, saya jadi mengingat hal-hal penting terkait hal
 1. closure,  function closure adalah sebuah fungsi yang mengakses variabel-variabel yang berada di lingkup yang lebih tinggi (outer scope/lexical scope) di mana fungsi tersebut didefinisikan. sederhananya fungsi di dalam fungsi :joy: 
 2. function as parameter, atau lebih sering disebut sebagai handler
 3. rest parameter, yaitu sebuah istilah untuk fungsi yang menampung lebih dari satu parameter/argumen, di golang namanya variadic :joy:
-5. high order function, yaitu fungsi yang mengembalikan fungsi lain sebagai return valuenya
+5. high order function, yaitu fungsi yang mengembalikan fungsi lain sebagai return valuenya, jika di python disebut sebagai [decorator](https://youtu.be/8D3Vmm1BGoY?t=909) jadi inget dependency injection di typescript :v
 6. self-referential function, biasa diterapkan pada pattern recursive function, yaitu fungsi yang memanggil dirinya sendiri sebagai return value-nya. biasanya di dalam fungsi ini di beri sebuah pengkondisian, jika pengkondisian tersebut sudah terpenuhi maka akan mengeksekusi perintah untuk menghentikan loop tersebut.
 7. multiple return, fungsi yang mengembalikan return value nya lebih dari satu, kalo di js sih pakai array. tapi di golang gege coy, langsung di return seperate by comma! tanpa basa basi kasih square bracket :joy:
 8. lexical scope adalah scope dimana variabel dapat diakses oleh scope tempat di definisikannya dan sub-blok scope
