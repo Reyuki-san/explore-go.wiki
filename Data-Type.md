@@ -104,7 +104,7 @@ lalu apa perbedaan antara slice dan array di golang? silahkan simak tabel beriku
 
 Array | Slice
 -- | --
-kumpulan nilai atau elemen | referensi dari tiap elemen tersebut - untuk membuat sebuah referensi kesebuah array/slice lain kamu dapat menggunakan teknik 2 index seperti `array[startIndex:beforeIndex]` invalid index akan menghasilkan sebuah slice kosong
+kumpulan nilai atau elemen | referensi dari tiap elemen tersebut - untuk membuat sebuah referensi kesebuah array/slice lain kamu dapat menggunakan teknik 2 index seperti `array[startIndex:beforeIndex]`
 ukuran / length untuk alokasinya wajib ditentukan pada saat deklarasi | opsional
 tetapi lengthnya dapat diset otomatis dengan syarat declare+assign secara bersamaan | tidak memerlukan persyaratan tersebut
 \- | merupakan sebuah tipe data reference - perubahan yang ada pada slice akan berdampak pada slice lain yang memiliki alamat memory yang sama
@@ -121,10 +121,14 @@ fungsi utilitas yang biasa digunakan pada slice
 
 Len | Cap
 -- | --
-return jumlah item yang tersedia saat ini | return max kapasitas yang dapat ditampung - kapasitas dapat berubah jika start indexnya berubah juga, tetapi tidak akan berpengaruh pada beforeIndex
+return jumlah item/length yang tersedia saat ini | return max kapasitas yang dapat ditampung - kapasitas dapat berubah jika start indexnya berubah juga, tetapi tidak akan berpengaruh pada beforeIndex
 <!--EndFragment-->
 </body>
 </html>
+
+---
+# Slice
+Perlu diperhatikan bahwa slice literal pada dasarnnya reference ke array, namun secara implicit
 
 ---
 # Map
