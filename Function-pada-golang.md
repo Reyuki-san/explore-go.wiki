@@ -27,4 +27,4 @@ pembahasan:
 2. menggunakan declaration
 - teknik menggunakan fungsi:
 1. menggunakan fungsi untuk performing recursion
-2. high-order function: [takes one or more functions as arguments (i.e. a procedural parameter, which is a parameter of a procedure that is itself a procedure), returns a function as its result.](https://en.wikipedia.org/wiki/Higher-order_function#:~:text=In%20mathematics%20and,as%20its%20result.)
+2. high-order function: [takes one or more functions as arguments (i.e. a procedural parameter, which is a parameter of a procedure that is itself a procedure), returns a function as its result.](https://en.wikipedia.org/wiki/Higher-order_function#:~:text=In%20mathematics%20and,as%20its%20result.) see [conversation](https://g.co/bard/share/b258ec8036ab) about [First-class citizen](https://en.wikipedia.org/wiki/First-class_citizen) for more info
