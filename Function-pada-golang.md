@@ -11,7 +11,7 @@ Berbicara tentang fungsi/method, saya jadi mengingat hal-hal penting terkait hal
 5. high order function, yaitu fungsi yang mengembalikan fungsi lain sebagai return valuenya, jika di python disebut sebagai [decorator](https://youtu.be/8D3Vmm1BGoY?t=909) jadi inget dependency injection di typescript :v
 6. self-referential function, biasa diterapkan pada pattern recursive function, yaitu fungsi yang memanggil dirinya sendiri sebagai return value-nya. biasanya di dalam fungsi ini di beri sebuah pengkondisian, jika pengkondisian tersebut sudah terpenuhi maka akan mengeksekusi perintah untuk menghentikan loop tersebut.
 7. multiple return, fungsi yang mengembalikan return value nya lebih dari satu, kalo di js sih pakai array. tapi di golang gege coy, langsung di return seperate by comma! tanpa basa basi kasih square bracket :joy:
-8. lexical scope adalah scope dimana variabel dapat diakses oleh scope tempat di definisikannya dan sub-blok scope
+8. [Lexical scope](https://en.wikipedia.org/wiki/Scope_(computer_science)#Lexical_scope_vs._dynamic_scope_2:~:text=to%20avoid%20collisions.-,Lexical%20scope,-vs.%20dynamic%20scope) adalah scope dimana variabel dapat diakses oleh scope tempat di definisikannya dan sub-blok scope
 
 sebenernya materi terkait function ini disemua bahasa pemrograman sama2 saja pada intinya, hanya perbedaan pada pattern syntaxnya dan nama istilahnya saja.
 
