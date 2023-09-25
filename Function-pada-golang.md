@@ -29,3 +29,4 @@ pembahasan:
 - teknik menggunakan fungsi:
 1. menggunakan fungsi untuk performing recursion
 2. high-order function: [takes one or more functions as arguments (i.e. a procedural parameter, which is a parameter of a procedure that is itself a procedure), returns a function as its result.](https://en.wikipedia.org/wiki/Higher-order_function#:~:text=In%20mathematics%20and,as%20its%20result.) see [conversation](https://g.co/bard/share/b258ec8036ab) about [First-class citizen](https://en.wikipedia.org/wiki/First-class_citizen) for more info
+3. passing function as [callback](https://developer.android.com/codelabs/jetpack-compose-basics#7:~:text=passing%20callbacks%20down)
