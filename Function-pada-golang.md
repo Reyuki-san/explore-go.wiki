@@ -20,6 +20,7 @@ untuk implementasi beberapa teknik penggunaan function, silahkan lihat [commit i
 referensi:
 - [kapan saya harus menggunakan function expression dan literal di go?](https://stackoverflow.com/questions/46323067/when-to-use-function-expression-rather-than-function-declaration-in-go)
 - [FUNCTION pada JAVASCRIPT : DECLARATION vs. EXPRESSION](https://www.youtube.com/watch?v=3-Grei4X2NI&list=PLFIM0718LjIWXagluzROrA-iBY9eeUt4w&index=33&ab_channel=WebProgrammingUNPAS)
+- [state hoisting](https://developer.android.com/codelabs/jetpack-compose-basics#7:~:text=process%20is%20called-,state%20hoisting,-.%20To%20hoist%20means) in jetpack compose
 
 pembahasan:
 - teknik membuat fungsi
